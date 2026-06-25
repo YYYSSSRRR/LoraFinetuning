@@ -1,0 +1,40 @@
+Model: Qwen2.5-0.5B-Instruct
+Method: LoRA
+
+Epochs: 2
+Batch Size: 2
+Gradient Accumulation: 4
+Learning Rate: 2e-4
+
+Training Logs
+
+epoch=0.08 loss=1.482
+epoch=0.16 loss=1.354
+epoch=0.24 loss=1.464
+epoch=0.32 loss=1.464
+epoch=0.40 loss=1.523
+epoch=0.48 loss=1.325
+epoch=0.56 loss=1.337
+epoch=0.64 loss=1.332
+epoch=0.72 loss=1.328
+epoch=0.80 loss=1.360
+epoch=0.88 loss=1.436
+epoch=0.96 loss=1.348
+epoch=1.04 loss=1.382
+epoch=1.12 loss=1.303
+epoch=1.20 loss=1.281
+epoch=1.28 loss=1.311
+epoch=1.36 loss=1.320
+epoch=1.44 loss=1.317
+epoch=1.52 loss=1.328
+epoch=1.60 loss=1.412
+epoch=1.68 loss=1.411
+epoch=1.76 loss=1.323
+epoch=1.84 loss=1.372
+epoch=1.92 loss=1.312
+epoch=2.00 loss=1.322
+
+Final Train Loss: 1.366
+Training Time: 1789 sec
+Samples/sec: 1.118
+Steps/sec: 0.14
